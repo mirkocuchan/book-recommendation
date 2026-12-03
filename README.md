@@ -148,7 +148,7 @@ Install:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/book-recommendation.git
+git clone https://github.com/mirkocuchan/book-recommendation.git
 cd book-recommendation
 ```
 
