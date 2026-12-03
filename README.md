@@ -276,7 +276,7 @@ book-recommendation/
 │   ├── dataset_preprocessing.py
 │   ├── recommender.py
 │   ├── scoring.py
-│   ├── web_scrapping.py
+│   ├── web_scraping.py
 │   └── utils/
 │       ├── file_utils.py
 │       └── text_utils.py
