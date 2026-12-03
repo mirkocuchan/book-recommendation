@@ -1,4 +1,4 @@
-from scripts.web_scrapping import scrape_goodreads_dataset
+from scripts.web_scraping import scrape_goodreads_dataset
 from scripts.utils.file_utils import merge_json_files
 import argparse
 

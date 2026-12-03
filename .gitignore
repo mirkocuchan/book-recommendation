@@ -16,3 +16,5 @@ env/
 # Logs y temporales
 *.log
 .vscode/
+__pycache__/
+*.pyc
